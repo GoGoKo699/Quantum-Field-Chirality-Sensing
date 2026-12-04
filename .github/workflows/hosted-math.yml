@@ -1,0 +1,44 @@
+name: Hosted mathematics
+on:
+  push:
+    branches:
+      - 'merlin/hosted-check-20261204T060456Z'
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CAPTURE_REVISION: '4189710f3367cb7461e353f9be564b38c49a4926'
+      CAPTURE_TREE: 'db9c94b2ffd2b35f55c0885c8a668e332f31f8a4'
+    steps:
+      - name: Check out validation tools and scientific source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Confirm exact scientific source
+        run: |
+          git merge-base --is-ancestor "$CAPTURE_REVISION" HEAD
+          test "$(git rev-parse "$CAPTURE_REVISION^{tree}")" = "$CAPTURE_TREE"
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Install pinned browser and math runtime
+        run: |
+          npm install --prefer-offline --no-audit --no-fund --fetch-retries=1 --fetch-timeout=20000 --prefix "$RUNNER_TEMP/math-runtime" playwright@1.56.1 mathjax-full@3.2.1
+          node "$RUNNER_TEMP/math-runtime/node_modules/playwright/cli.js" install chromium --only-shell
+      - name: Capture actual hosted Markdown at both widths
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
+          node tools/hosted_math/capture_hosted_math.cjs --root "$GITHUB_WORKSPACE" --repository "$GITHUB_REPOSITORY" --revision "$CAPTURE_REVISION" --output "$RUNNER_TEMP/hosted-math"
+      - name: Retain capture receipts and screenshots
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hosted-math-4189710f3367cb7461e353f9be564b38c49a4926
+          path: ${{ runner.temp }}/hosted-math
+          if-no-files-found: warn
+          retention-days: 7
