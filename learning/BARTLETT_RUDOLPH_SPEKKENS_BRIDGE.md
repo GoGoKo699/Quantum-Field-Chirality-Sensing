@@ -29,6 +29,10 @@ p_\mathrm{r}=\tfrac14-\tfrac14(c^3+s^3)^2.
 
 For the negative triad the two probabilities are exchanged. The difference for the positive triad is $`c^3s^3=t^3/8+O(t^5)`$. Each individual probability starts at $`3t^2/16+O(t^3)`$. The two settings thus have a cubic difference and quadratic variances at short exposure. Across independent repetitions, a quadratic variance divided by the square of a cubic gap gives a fourth-power sample cost. The [protocol](../science/protocol.md) makes this uniform over the whole promised family, and the [converse](../science/converse.md) shows the exponent cannot be improved under the same exposure and memory rules.
 
+## Keep the fields on during the exchange
+
+Run the same singlet source and readout with a finite exchange pulse after the dwell, then before it. Decompose the triplet event into a single-pair singlet return minus a two-pair singlet return. Trace out sheltered spin 4 in the first term and identify the maximally mixed spin on its former partner. Both terms are now returns into the subspace that was prepared. Reversing the schedule interchanges forward and backward transition amplitudes within each subspace. This proves exact oddness of the measured contrast under field inversion. In the [finite-pulse proof](../science/finite-exchange.md), insert the orthogonal triad above and a pulse duration equal to the dwell. Check how the cubic signal depends on total exposure and why a pulse with no free dwell gives no contrast.
+
 ## Where the project extends the review
 
 The review supplies the group average, the singlet pairings, and the idea of using joint effects to learn relative information. The project proves the three-spin obstruction by using Pauli supports, derives an exact signed difference for the crossed pairings, and bounds the information per experiment at short exposure. The [robustness analysis](../science/robustness.md) then connects the rare-event gain to a realistic issue. A common detector offset cancels from the mean difference, but its shot noise remains. Continue to the [milestone map](MILESTONES.md) for the full sequence.

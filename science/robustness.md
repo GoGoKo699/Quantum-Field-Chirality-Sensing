@@ -123,6 +123,8 @@ p_s(W)=\cos^2(\eta/2)\,p_s(P)
 
 Subtracting cancels the shared extra term, giving $`p_F(W)-p_R(W)=\cos^2(\eta/2)[p_F(P)-p_R(P)]`$. For a common area error with nonzero cosine, the deterministic sign is preserved and the rare-event rates remain quadratic or smaller. The identity assumes isotropic exchange during the pulse, with the same area in both settings and local rotations confined to the field-exposure window.
 
+When the fields remain on during exchange, [finite exchange](finite-exchange.md) uses reciprocity of the same-source, same-detector experiment. The individual probabilities need no isolated-pulse approximation. The reciprocal contrast remains exactly inversion-odd, and a constant pulse admits a uniform sign window in pulse area and total field exposure.
+
 ## Device resources
 
 A nearest-neighbor layout can prepare singlets on pairs 12 and 34, insert one exchange pulse on the 23 link either before or after exposure, then resolve the singlet-versus-triplet outcome on each original pair. The exchange area $`\int J_{23}(s)\,ds=\pi`$ implements a SWAP up to phase when the interaction is $`J_{23}(s)\mathbf S_2\cdot\mathbf S_3`$ with $`\hbar=1`$. Its singlet and triplet eigenvalues differ by one, which gives their relative phase of $`\pi`$. The two settings share the physical pairs, source and detector. Each round uses four spins, three signal exposures in the sheltered model, one exchange SWAP, two binary pair readouts, and no retained quantum state from a previous round. Both event and non-event shots count. The exposure time $`t`$ excludes preparation, switching, the exchange pulse, readout and reset. A wall-clock comparison must charge those times and calibration rounds.
