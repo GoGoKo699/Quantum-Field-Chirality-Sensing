@@ -330,13 +330,13 @@ This route has **30 milestones**. The first 11 connect the local spin rotation, 
 
 **Central question.** Which imperfections can change the sign of the contrast?
 
-**Understanding target.** Compare a setting-dependent readout bias with the cubic contrast, and interpret a fourth local rotation through the three relative rotations obtained by factoring out a common rotation.
+**Understanding target.** Compare a setting-dependent readout bias with the cubic contrast. Factor out the fourth local rotation to interpret spectator leakage. Then decompose the finite-pulse event into two subspace returns and use reciprocity to identify which part of the signal survives a reversed schedule.
 
 **Dependencies and story role.** M17–M18 establish the ideal sign gap, and M26 distinguishes common offsets from statistical noise.
 
-**Conceptual connection.** A shared readout offset adds noise. A differential offset can imitate chirality. A leaking spectator changes the field reference itself.
+**Conceptual connection.** A shared readout offset adds noise. A differential offset can imitate chirality. A leaking spectator changes the field reference itself. With complete shelter and a reciprocal exchange schedule, fields acting during the pulse contribute only to the inversion-odd contrast.
 
-**Source.** [Robustness](../science/robustness.md)
+**Source.** [Robustness](../science/robustness.md) · [Finite exchange](../science/finite-exchange.md)
 
 ### M28 A second coherent exposure
 
@@ -366,7 +366,7 @@ This route has **30 milestones**. The first 11 connect the local spin rotation, 
 
 **Central question.** What quantum information does the apparatus gain from what physical resources?
 
-**Understanding target.** Explain the field-reversal blindness with three spins, how a sheltered fourth spin plus one SWAP gives a signed readout, why the ideal short-exposure rate is optimal, and which practical assumptions delimit it.
+**Understanding target.** Explain the field-reversal blindness with three spins, how a sheltered fourth spin plus one SWAP gives a signed readout, why the ideal short-exposure rate is optimal, and how the concurrent-pulse result charges the dwell, the pulse duration, and the pulse area.
 
 **Dependencies and story role.** Use M11 for the model, M12–M18 for the exact signal, M20–M25 for its rate, and M26–M29 for the nearby experiments.
 

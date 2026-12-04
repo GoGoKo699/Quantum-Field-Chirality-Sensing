@@ -8,6 +8,7 @@
 - [Sensing protocol](science/protocol.md): Two configurations of a common SWAP and detector, exact chirality contrast, finite sign guarantee and Bernstein bound.
 - [Converse](science/converse.md): Exact three-spin blindness and small-time Hellinger bound.
 - [Robustness](science/robustness.md): Binary detector floor, routing-dependent bias and imperfect spectator shielding.
+- [Finite exchange](science/finite-exchange.md): Same-source reciprocity, exact oddness during a concurrent pulse, finite area and duration bounds, and sensing cost at fixed positive dwell fraction.
 - [Two exposures](science/two-exposures.md): One extra coherent sensing window and a cyclic exchange replace the sheltered spin.
 
 ## Learn and reproduce
