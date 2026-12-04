@@ -27,7 +27,7 @@ Spin time reversal $`\Theta=(i\sigma_y)^{\otimes 4}\mathcal K`$, with $`\mathcal
 $`R(\mathbf b)=\Theta F(-\mathbf b)^\dagger\Theta^{-1}`$.
 For a shaped exchange pulse, this identity holds when the reverse setting also reverses the pulse envelope. The singlet source and both pair-spin projections are fixed by spin time reversal.
 
-For any time-reversal-invariant projection $`E`$, the survival of $`E/\operatorname{Tr}E`$ in $`E`$ agrees under a unitary $`V`$ and its reciprocal $`\Theta V^\dagger\Theta^{-1}`$. The survival is the sum of squared transition amplitudes between basis states in the same subspace, divided by its dimension. Reciprocity interchanges the input and output basis states and leaves that sum unchanged.
+For any time-reversal-invariant projection $`E`$, the survival of $`E/\mathrm{Tr}E`$ in $`E`$ agrees under a unitary $`V`$ and its reciprocal $`\Theta V^\dagger\Theta^{-1}`$. The survival is the sum of squared transition amplitudes between basis states in the same subspace, divided by its dimension. Reciprocity interchanges the input and output basis states and leaves that sum unchanged.
 
 Use $`Q=S_{12}\otimes I_{34}-A`$. The contribution from $`A`$ is a rank-one survival. For the $`S_{12}`$ term, trace out spin 4 before applying either setting. Neither setting acts on it, and the singlet on 34 gives the reduced source $`S_{12}\otimes I_3/2`$. The $`S_{12}`$ term is therefore a rank-two survival on spins 123. Applying reciprocity to the two terms gives
 
@@ -53,7 +53,7 @@ v_1=-iQW_0(tK+\tau D)a,\qquad
 v_2=-QW_0(t^2K^2/2+t\tau DK+\tau^2M)a .
 ```
 
-The coefficient of $`\lambda^3`$ in the contrast is $`4\operatorname{Re}\langle v_1,v_2\rangle`$. It is invariant under a common proper rotation of the fields. The only invariant rank-three tensor is a multiple of the Levi-Civita tensor, and using any field twice gives zero under this contraction. Hence the coefficient is proportional to $`\chi`$ and can be evaluated at the orthonormal triad $`(e_x,e_y,e_z)`$.
+The coefficient of $`\lambda^3`$ in the contrast is $`4\mathrm{Re}\langle v_1,v_2\rangle`$. It is invariant under a common proper rotation of the fields. The only invariant rank-three tensor is a multiple of the Levi-Civita tensor, and using any field twice gives zero under this contraction. Hence the coefficient is proportional to $`\chi`$ and can be evaluated at the orthonormal triad $`(e_x,e_y,e_z)`$.
 
 For the contraction, set $`L=(K_+,K_-,iPK_-)`$, $`f=(1,\cos(\alpha u),\sin(\alpha u))`$, and use $`D=\sum_j L_j\int_0^1 f_j`$, $`M=\sum_{j,k}L_j L_k\int_0^1 du\,f_j(u)\int_0^u dv\,f_k(v)`$. Substitution in the two amplitudes with $`K=(X_1+Y_2+Z_3)/2`$ gives
 
