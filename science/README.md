@@ -12,3 +12,6 @@
 Field reversal changes the rare-event rate at cubic order. The rate itself starts at quadratic order. Their ratio in the decision variance explains the number of runs required. The acquisition bound compares the full classical records available after each fresh quantum probe.
 
 The [learning route](../learning/README.md) develops the rotation symmetry and the singlet contraction from one external source. The [verification guide](../verification/README.md) describes finite matrix checks of the identities and limiting scales.
+
+
+**[How many exposures must remain coherent?](../science/coherent-blocks.md)** — With at most b short exposures before each quantum reset, the optimal total slot budget for fixed confidence is of order max{1/t, 1/(b³t⁴)}.

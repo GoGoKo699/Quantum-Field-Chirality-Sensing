@@ -18,6 +18,9 @@ A finite exchange pulse need not interrupt the field. Reversing the pulse and fr
 
 The main result uses ideal rotation-invariant preparation and readout. A fixed false-positive floor can change the exposure-time scaling of the binary test. The field vectors are angular-frequency vectors, and the handedness is the sign of their ordered scalar triple product.
 
+
+**[How many exposures must remain coherent?](science/coherent-blocks.md)** — With at most b short exposures before each quantum reset, the optimal total slot budget for fixed confidence is of order max{1/t, 1/(b³t⁴)}.
+
 ## Reproduce the checks
 
 ```sh

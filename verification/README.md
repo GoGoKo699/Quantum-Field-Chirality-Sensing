@@ -15,3 +15,6 @@ python verification/verify.py
 | [Finite exchange](verify_finite_exchange.py) | Checks same-source reciprocity, the finite-pulse cubic coefficient and sign window at multiple areas and dwell fractions. Also checks exact reciprocity for a reversed asymmetric pulse envelope. |
 
 Expected residuals in the finite algebra checks are below $10^{-12}$. Small-time fitted slopes in the ideal tests should be within 0.01 of their limiting integer values. These are finite arithmetic checks at the sampled points. Uniform guarantees and the converse for all allowed experiments use the [analytical arguments](../science/README.md).
+
+
+Run [the how many exposures must remain coherent? check](../verification/check_coherent_blocks.py) with `python3 -B verification/check_coherent_blocks.py` from the root. The example tests the formulas in [the derivation](../science/coherent-blocks.md).

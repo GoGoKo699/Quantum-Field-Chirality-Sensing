@@ -373,3 +373,6 @@ This route has **30 milestones**. The first 11 connect the local spin rotation, 
 **Conceptual connection.** The signed response requires a way to compare ordered field rotations. The acquisition cost then depends on how much statistical noise the detector adds to that response.
 
 **Source.** [Science index](../science/README.md) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
+
+
+**Apply the final milestone.** Compare a coherent window of length t^(−1/2) to collecting the same number of separate classical reports. [Check the argument](../science/coherent-blocks.md).
