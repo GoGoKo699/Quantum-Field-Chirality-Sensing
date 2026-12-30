@@ -18,3 +18,6 @@
 - [Verification](verification/README.md): Exact finite dimensions, numerical identities and limits of the tests.
 
 The matched rate fixes the field bound and the chirality gap and charges all rounds. It permits classical adaptation across rounds and ideal rotation-invariant quantum operations within a round.
+
+
+**[How many exposures must remain coherent?](science/coherent-blocks.md)** — With at most b short exposures before each quantum reset, the optimal total slot budget for fixed confidence is of order max{1/t, 1/(b³t⁴)}.
